@@ -45,6 +45,7 @@
      增删键位只改这里；index.html 只负责判定，不再各自维护一份文案。
      ======================================================================= */
 
+  /* 口径 → docs/OPERATIONS.md（键位唯一口径）。本文件图例表：PAD_LEGEND / KBD_LEGEND / TOUCH_LEGEND / HINT_*。 */
   /* 手柄图例。pin 对应 SVG 里的 data-pin，用来做悬停高亮与实按高亮。 */
   var PAD_LEGEND = [
     { pin: "stick", k: "左摇杆",   act: "移动" },

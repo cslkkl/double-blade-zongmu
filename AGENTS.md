@@ -146,9 +146,6 @@ CHAR     // 12 个动作的中文名 / 英文名
 
 ## 待办
 
-- [ ] **代码侧没有回指文档**：`index.html` 的 `WEAPONS` / `buildWaves()` / `Enemy` 构造与 `js/guide.js` 四张图例表，
-  表头都该加一行「口径 → docs/GAMEPLAY.md（或 OPERATIONS.md）」。现在只有文档指代码、没有注释指回来，
-  改数值时从代码这一侧查不到同步点。清单见 [docs/README.md](docs/README.md) 的反向路由表。
 - [ ] `FX.drawHudPanel` 无调用方（`FX.drawWhirl` 已接进 `drawWhirlAsset`）。
 - [ ] `slice_anim_extra.py` 写 `scaleFix: 1.0` 只是占位，需按内容高反算后手改（当前三个 clip 已是 0.914 / 0.867 / 0.754）。
 - [ ] 武器出招帧号由 `swingT` 推导、不跟 fps：想更顺就重出 `seq-<key>.png` 再跑 `slice_weapon_seq.py`，别在代码里插帧。

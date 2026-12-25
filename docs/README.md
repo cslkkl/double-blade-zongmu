@@ -44,9 +44,7 @@
 | `js/` 或 `assets/` 任何改动 | 版本号走 `node tools/bump-version.mjs --note "说明"`（格式见 [DEPLOY.md](DEPLOY.md) 第四节），别手改 | `node tools/bump-version.mjs --check` |
 | 键位、数值、体数这类漂移事实 | 只改 home 一处，其余抄本按上表跟改 | 同上 |
 
-**代码侧回指**：`index.html` 与 `js/` 目前只有文档指过去、没有注释指回来 ——
-`WEAPONS`、`buildWaves()`、`Enemy` 构造、`js/guide.js` 的表头都该加一行「口径 → 本文档」。
-这条已记在 [../AGENTS.md](../AGENTS.md) 的待办里，属代码 owner 的范围。
+**代码侧回指**：`index.html` 的 `WEAPONS` / `buildWaves()` / `Enemy` 构造与 `js/guide.js` 的图例表已加「口径 → 本文档」注释（2026-12-25）。
 
 | 文件 | 回答什么 | 读者 |
 |---|---|---|
