@@ -33,8 +33,11 @@ NEW = [
 # 的内容高天然更矮，按包围盒归一化会把弯腰的人放大到站立高度 —— 这是踩过的坑
 # （宽高比 2.19 → 1.19 那批）。所以本脚本**不自动写** scaleFix：
 #   · 已存在的 clip：patch_js 原样沿用文件里的旧值（手改过的校准不会被覆盖）
-#   · 新增的 clip：写 1.0 占位并大声警告，必须人眼实测后再手改
+#   · 新增的 clip：无实测值才写 1.0 占位并大声警告，必须人眼实测后再手改
 # estimate_scale_fix() 只把「按包围盒反算」的数字打出来给人对照，不落盘。
+#
+# 2026-10-25：三个 clip 已按实测内容高手改过，脚本默认值跟上（别再退回 1.0 占位）。
+SCALE_FIX = {"pickup": 0.914, "attack-heavy": 0.867, "attack-thrust": 0.754}
 
 
 def estimate_scale_fix(body_h, canvas_h, idle_ratio):
@@ -153,7 +156,7 @@ def slice_one(png, clip, nominal, fps, loop):
         "anchorX": round(ax, 4),
         "footY": 1.0,
         # ⚠️ 只作新增 clip 的初值。已存在的 clip 由 patch_js 沿用旧值，绝不覆盖。
-        "scaleFix": 1.0,
+        "scaleFix": SCALE_FIX.get(clip, 1.0),
         "estimate": est,
         "bodyH": body,
         "files": [f"assets/anim/{f}" for f in files],
