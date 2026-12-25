@@ -148,12 +148,6 @@ CHAR     // 12 个动作的中文名 / 英文名
 
 - [ ] 武器出招帧号由 `swingT` 推导、不跟 fps：想更顺就重出 `seq-<key>.png` 再跑 `slice_weapon_seq.py`，别在代码里插帧。
 - [ ] 持械行走（`WEAPON_WALK_CLIP`）的画风与原画有差距：要统一得连 `hold-*` / `atk-*` 一起重出。
-- [ ] **武器帧的 `anchorX` 还是脚本猜的，31 个状态有逐帧差**（最大跨度 0.61 ≈ 屏幕 97px）。
-  工具已就位（`tools/align_weapon_frames.html` 人眼拖 → 导出 JSON → `tools/align_apply.py` 回填）。
-  `python tools/align_apply.py --report` 查现状。
-
-## 已结清（上一轮清死素材）
-
 - [x] ~~`js/assets.js` 里 `pose1` / `charFront` / `charSide` / `charBack` 四个键无消费方~~ —— 2026-10-25 已删（连文件，省 260 KB）。
 - [x] ~~`itCowrie` / `itEye` 与 `iconEye` / `iconMask` / `iconLeiwen` / `iconTree` 六个图标键无消费方~~ —— 2026-10-25 已删（连文件，省 33 KB）；`prep_icons.py` 加了 `DEAD_ITEMS` / `WRITE_UI_ICONS` 开关，防止重跑复活。
 - [x] ~~`wpShort` 与 `wpDagger` 同路径、`wpRock` 与 `itRock` 同路径~~ —— 2026-10-25 删掉 `itRock`（无人读），并在 `Assets.load()` 加同路径去重：现在 41 键 / 40 条路径，`wpShort`/`wpDagger` 共用同一个 `Image`。
