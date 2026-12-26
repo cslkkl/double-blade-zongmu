@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/brand/icon.png" alt="双刃战士 · 纵目 — 青铜纵目面具徽章" width="96" height="96">
+</p>
+
 # 双刃战士 · 纵目
 
 > 两个纵目祭司，守着一座祭祀坑，把从坑里爬出来的锈蚀打回去。
